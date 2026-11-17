@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ad Set Judge — Report</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card: #ffffff;
+    --text: #212529;
+    --muted: #6c757d;
+    --border: #dee2e6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding: 2rem 1rem;
+  }
+  .container { max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+  .subtitle { color: var(--muted); margin-bottom: 1.5rem; }
+  .stats {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+  }
+  .stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    flex: 1;
+    min-width: 150px;
+  }
+  .stat-card .label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .stat-card .value { font-size: 1.5rem; font-weight: 700; }
+  .verdicts-row {
+    margin-bottom: 1.5rem;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .stat-badge {
+    display: inline-block;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.3rem 0.75rem;
+    border-radius: 4px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 0.875rem;
+  }
+  th {
+    background: #343a40;
+    color: #fff;
+    text-align: left;
+    padding: 0.6rem 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.5rem 0.75rem;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+  }
+  tr:hover { background: #f1f3f5; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .reason { font-size: 0.8rem; color: var(--muted); max-width: 280px; }
+  .badge {
+    display: inline-block;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    margin-top: 2rem;
+  }
+  @media (max-width: 768px) {
+    table { font-size: 0.75rem; }
+    .stat-card { min-width: 120px; }
+    td, th { padding: 0.4rem 0.5rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Ad Set Judge</h1>
+  <p class="subtitle">Kill / Keep / Scale verdicts — Margin: 60%</p>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="label">Ad Sets</div>
+      <div class="value">12</div>
+    </div>
+    <div class="stat-card">
+      <div class="label">Total Spend</div>
+      <div class="value">$2,788.61</div>
+    </div>
+    <div class="stat-card">
+      <div class="label">Total Revenue</div>
+      <div class="value">$5,589.53</div>
+    </div>
+    <div class="stat-card">
+      <div class="label">Overall ROAS</div>
+      <div class="value">2.00x</div>
+    </div>
+    <div class="stat-card">
+      <div class="label">Break-even ROAS</div>
+      <div class="value">1.67x</div>
+    </div>
+  </div>
+
+  <div class="verdicts-row">
+    <span class="stat-badge" style="background:#0d6efd">SCALE: 1</span> <span class="stat-badge" style="background:#198754">RAISE BUDGET: 1</span> <span class="stat-badge" style="background:#dc3545">KILL: 3</span> <span class="stat-badge" style="background:#6c757d">UNTESTED: 7</span> 
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Ad Set</th>
+        <th>Campaign</th>
+        <th>Verdict</th>
+        <th>ROAS</th>
+        <th>BE ROAS</th>
+        <th>Spend</th>
+        <th>Revenue</th>
+        <th>CPA</th>
+        <th>Purchases</th>
+        <th>ATCs</th>
+        <th>Days</th>
+        <th>Reason</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+            <td>Recipe / How-To — Carousel — Interest Stack</td>
+            <td>UrbanThread Apparel — Testing — New Concepts</td>
+            <td><span class="badge" style="background:#0d6efd">SCALE</span></td>
+            <td class="num">4.73</td>
+            <td class="num">1.67</td>
+            <td class="num">$202.70</td>
+            <td class="num">$958.00</td>
+            <td class="num">$25.34</td>
+            <td class="num">8</td>
+            <td class="num">12</td>
+            <td class="num">21</td>
+            <td class="reason">ROAS 4.73 is 2.8x break-even (1.67). Duplicate into CBO or raise budget aggressively.</td>
+        </tr>
+        <tr>
+            <td>Founder Story TSL — Carousel — LAL 1% Purch</td>
+            <td>NovaBrew Coffee — CBO — Broad</td>
+            <td><span class="badge" style="background:#198754">RAISE BUDGET</span></td>
+            <td class="num">2.65</td>
+            <td class="num">1.67</td>
+            <td class="num">$300.22</td>
+            <td class="num">$796.25</td>
+            <td class="num">$23.09</td>
+            <td class="num">13</td>
+            <td class="num">42</td>
+            <td class="num">10</td>
+            <td class="reason">ROAS 2.65 is 1.6x break-even (1.67). Profitable — increase daily budget 20-30%.</td>
+        </tr>
+        <tr>
+            <td>Challenge / 30-Day — Video — Interest Stack</td>
+            <td>UrbanThread Apparel — Testing — New Concepts</td>
+            <td><span class="badge" style="background:#dc3545">KILL</span></td>
+            <td class="num">1.46</td>
+            <td class="num">1.67</td>
+            <td class="num">$66.79</td>
+            <td class="num">$97.47</td>
+            <td class="num">$22.26</td>
+            <td class="num">3</td>
+            <td class="num">7</td>
+            <td class="num">14</td>
+            <td class="reason">ROAS 1.46 is below break-even (1.67) after 14 days and $66.79 spend. Kill the whole ad set.</td>
+        </tr>
+        <tr>
+            <td>Lifestyle Montage — Static — LAL 1% Purch</td>
+            <td>GlowTide Skincare — CBO — Lookalike</td>
+            <td><span class="badge" style="background:#dc3545">KILL</span></td>
+            <td class="num">0.71</td>
+            <td class="num">1.67</td>
+            <td class="num">$352.40</td>
+            <td class="num">$248.61</td>
+            <td class="num">$117.47</td>
+            <td class="num">3</td>
+            <td class="num">5</td>
+            <td class="num">7</td>
+            <td class="reason">ROAS 0.71 is below break-even (1.67) after 7 days and $352.40 spend. Kill the whole ad set.</td>
+        </tr>
+        <tr>
+            <td>Unboxing Experience — Video — LAL 3% ATC</td>
+            <td>GlowTide Skincare — CBO — Lookalike</td>
+            <td><span class="badge" style="background:#dc3545">KILL</span></td>
+            <td class="num">0.99</td>
+            <td class="num">1.67</td>
+            <td class="num">$306.44</td>
+            <td class="num">$302.60</td>
+            <td class="num">$61.29</td>
+            <td class="num">5</td>
+            <td class="num">10</td>
+            <td class="num">14</td>
+            <td class="reason">ROAS 0.99 is below break-even (1.67) after 14 days and $306.44 spend. Kill the whole ad set.</td>
+        </tr>
+        <tr>
+            <td>Objection Handler — Carousel — LAL 3% ATC</td>
+            <td>NovaBrew Coffee — CBO — Lookalike</td>
+            <td><span class="badge" style="background:#6c757d">UNTESTED</span></td>
+            <td class="num">4.30</td>
+            <td class="num">1.67</td>
+            <td class="num">$329.44</td>
+            <td class="num">$1,417.52</td>
+            <td class="num">$25.34</td>
+            <td class="num">13</td>
+            <td class="num">42</td>
+            <td class="num">6</td>
+            <td class="reason">Only 6 days running — need 7 full days before any call.</td>
+        </tr>
+        <tr>
+            <td>Problem-Solution CSL — Carousel — Broad 18-65</td>
+            <td>NovaBrew Coffee — CBO — Lookalike</td>
+            <td><span class="badge" style="background:#6c757d">UNTESTED</span></td>
+            <td class="num">4.13</td>
+            <td class="num">1.67</td>
+            <td class="num">$282.82</td>
+            <td class="num">$1,167.30</td>
+            <td class="num">$15.71</td>
+            <td class="num">18</td>
+            <td class="num">46</td>
+            <td class="num">3</td>
+            <td class="reason">Only 3 days running — need 7 full days before any call.</td>
+        </tr>
+        <tr>
+            <td>Recipe / How-To — Static — LAL 1% Purch</td>
+            <td>NovaBrew Coffee — CBO — Broad</td>
+            <td><span class="badge" style="background:#6c757d">UNTESTED</span></td>
+            <td class="num">0.00</td>
+            <td class="num">1.67</td>
+            <td class="num">$74.07</td>
+            <td class="num">$0.00</td>
+            <td class="num">—</td>
+            <td class="num">0</td>
+            <td class="num">0</td>
+            <td class="num">6</td>
+            <td class="reason">Only 6 days running — need 7 full days before any call.</td>
+        </tr>
+        <tr>
+            <td>Recipe / How-To — Static — LAL 3% ATC</td>
+            <td>NovaBrew Coffee — CBO — Lookalike</td>
+            <td><span class="badge" style="background:#6c757d">UNTESTED</span></td>
+            <td class="num">0.85</td>
+            <td class="num">1.67</td>
+            <td class="num">$81.96</td>
+            <td class="num">$69.42</td>
+            <td class="num">$40.98</td>
+            <td class="num">2</td>
+            <td class="num">5</td>
+            <td class="num">7</td>
+            <td class="reason">Micro-signal — 2 purchases (need 3).</td>
+        </tr>
+        <tr>
+            <td>Recipe / How-To — Video — Broad 25-45 F</td>
+            <td>GlowTide Skincare — CBO — Lookalike</td>
+            <td><span class="badge" style="background:#6c757d">UNTESTED</span></td>
+            <td class="num">0.82</td>
+            <td class="num">1.67</td>
+            <td class="num">$387.67</td>
+            <td class="num">$318.78</td>
+            <td class="num">$129.22</td>
+            <td class="num">3</td>
+            <td class="num">4</td>
+            <td class="num">6</td>
+            <td class="reason">Only 6 days running — need 7 full days before any call.</td>
+        </tr>
+        <tr>
+            <td>Street Interview — Carousel — LAL 3% ATC</td>
+            <td>NovaBrew Coffee — CBO — Broad</td>
+            <td><span class="badge" style="background:#6c757d">UNTESTED</span></td>
+            <td class="num">1.99</td>
+            <td class="num">1.67</td>
+            <td class="num">$60.22</td>
+            <td class="num">$120.06</td>
+            <td class="num">$20.07</td>
+            <td class="num">3</td>
+            <td class="num">3</td>
+            <td class="num">8</td>
+            <td class="reason">Micro-signal — 3 add-to-carts (need 5).</td>
+        </tr>
+        <tr>
+            <td>UGC Review Compilation — Carousel — Broad 18-65</td>
+            <td>ZenLeaf Wellness — Retargeting — 7d VC</td>
+            <td><span class="badge" style="background:#6c757d">UNTESTED</span></td>
+            <td class="num">0.27</td>
+            <td class="num">1.67</td>
+            <td class="num">$343.88</td>
+            <td class="num">$93.52</td>
+            <td class="num">$171.94</td>
+            <td class="num">2</td>
+            <td class="num">2</td>
+            <td class="num">6</td>
+            <td class="reason">Only 6 days running — need 7 full days before any call.</td>
+        </tr>
+    </tbody>
+  </table>
+
+  <footer>
+    Generated by adset-judge &middot; Synthetic data only
+  </footer>
+</div>
+</body>
+</html>
