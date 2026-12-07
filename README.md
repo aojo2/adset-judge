@@ -6,7 +6,7 @@ A Python CLI that reads a Meta Ads Manager CSV export and decides **kill / keep 
 
 Running paid ads on Meta means judging dozens of ad sets every week: which ones deserve more budget, which ones are bleeding money, and which ones haven't earned a verdict yet. Most operators make these calls by gut or by staring at spreadsheets.
 
-`adset-judge` encodes the full decision playbook into a rules engine. Feed it an export, set your margin, and get a clean verdict for every ad set in seconds.
+`adset-judge` encodes the full decision playbook into a rules engine — the same rules I use to run Meta ad tests for DTC brands. Feed it an export, set your margin, and get a clean verdict for every ad set in seconds.
 
 ## Tech stack
 
