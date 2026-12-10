@@ -2,6 +2,8 @@
 
 A Python CLI that reads a Meta Ads Manager CSV export and decides **kill / keep running / raise budget / scale** for every ad set — using the same rules a real DTC media buyer follows daily.
 
+**Demo video (3:24):** [Watch it here](https://drive.google.com/file/d/1UKaRtoRyqegTqKMi2rmGex1r03WkQ2f0/view)
+
 ## Why this exists
 
 Running paid ads on Meta means judging dozens of ad sets every week: which ones deserve more budget, which ones are bleeding money, and which ones haven't earned a verdict yet. Most operators make these calls by gut or by staring at spreadsheets.
